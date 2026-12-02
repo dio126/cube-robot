@@ -1,0 +1,6 @@
+# 二进制文件：禁止换行符转换和文本比较，避免 CAD 文件被改坏
+*.SLDPRT binary
+*.SLDASM binary
+*.SLDDRW binary
+*.jpg binary
+*.png binary

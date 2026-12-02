@@ -1,0 +1,35 @@
+# Python 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 视觉程序运行时自动保存的失败现场
+fails/
+
+# 编辑器与本机工具的配置
+.vscode/
+.idea/
+.zcode/
+
+# Keil 编译产物和界面布局
+Objects/
+Listings/
+*.uvguix.*
+*.uvgui.*
+*.dep
+*.lst
+*.lnp
+*.map
+*.build_log.htm
+
+# SolidWorks 打开文件时生成的临时文件
+~$*
+~*.swp
+
+# 备份文件
+*.bak
+
+# 与项目无关的本机文件（未下完的下载、快捷方式）
+*.wxdownload
+*.lnk
